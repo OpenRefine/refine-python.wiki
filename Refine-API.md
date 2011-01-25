@@ -1,7 +1,5 @@
 # Refine API
 
-* hi
-
 This is a generic API reference for interacting with Refine's HTTP API.
 
 When uploading files you will need to send the data as `multipart/form-data`, e.g.:
